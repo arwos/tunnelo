@@ -1,9 +1,7 @@
 # tunnelo
 
 `tunnelo` exposes a local HTTP service or a directory of static files to the
-internet via an outbound WebSocket connection. It is a self-hosted MVP similar
-in purpose to ngrok: the local machine does not need a public IP address nor
-inbound open ports.
+internet via an outbound WebSocket connection. 
 
 The project consists of two programs:
 
