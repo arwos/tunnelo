@@ -19,9 +19,9 @@ import (
 
 	"github.com/coder/websocket"
 
-	"go.arwos.org/tunnelo/internal/auth"
-	"go.arwos.org/tunnelo/internal/protocol"
-	"go.arwos.org/tunnelo/internal/util"
+	"github.com/arwos/tunnelo/internal/auth"
+	"github.com/arwos/tunnelo/internal/protocol"
+	"github.com/arwos/tunnelo/internal/util"
 )
 
 const (

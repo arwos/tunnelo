@@ -13,10 +13,10 @@ import (
 	"testing"
 	"time"
 
-	"go.arwos.org/tunnelo/internal/auth"
-	"go.arwos.org/tunnelo/internal/client"
-	"go.arwos.org/tunnelo/internal/server"
-	"go.arwos.org/tunnelo/internal/util"
+	"github.com/arwos/tunnelo/internal/auth"
+	"github.com/arwos/tunnelo/internal/client"
+	"github.com/arwos/tunnelo/internal/server"
+	"github.com/arwos/tunnelo/internal/util"
 )
 
 func TestHTTPRoundTripThroughTunnel(t *testing.T) {

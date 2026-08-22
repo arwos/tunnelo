@@ -1,4 +1,4 @@
-module go.arwos.org/tunnelo
+module github.com/arwos/tunnelo
 
 go 1.26.5
 

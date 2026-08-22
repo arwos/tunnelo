@@ -21,9 +21,9 @@ import (
 	"strings"
 	"time"
 
-	"go.arwos.org/tunnelo/internal/auth"
-	"go.arwos.org/tunnelo/internal/server"
-	"go.arwos.org/tunnelo/internal/util"
+	"github.com/arwos/tunnelo/internal/auth"
+	"github.com/arwos/tunnelo/internal/server"
+	"github.com/arwos/tunnelo/internal/util"
 )
 
 func main() {

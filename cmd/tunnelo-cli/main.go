@@ -19,8 +19,8 @@ import (
 	"strconv"
 	"strings"
 
-	"go.arwos.org/tunnelo/internal/client"
-	"go.arwos.org/tunnelo/internal/util"
+	"github.com/arwos/tunnelo/internal/client"
+	"github.com/arwos/tunnelo/internal/util"
 )
 
 func main() {

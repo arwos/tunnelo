@@ -6,7 +6,7 @@ import (
 	"io"
 	"testing"
 
-	"go.arwos.org/tunnelo/internal/auth"
+	"github.com/arwos/tunnelo/internal/auth"
 )
 
 func TestParseConfig(t *testing.T) {

@@ -14,7 +14,7 @@ import (
 
 	"github.com/coder/websocket"
 
-	"go.arwos.org/tunnelo/internal/protocol"
+	"github.com/arwos/tunnelo/internal/protocol"
 )
 
 var ErrTunnelClosed = errors.New("server: tunnel closed")

@@ -7,7 +7,7 @@
 
 ## Этап 0. Скелет и зависимости
 
-- `go.mod`: модуль `go.arwos.org/tunnelo`, go 1.26.
+- `go.mod`: модуль `github.com/arwos/tunnelo`, go 1.26.
 - Директорий проекта по структуре из плана:
   ```
   cmd/publish-server/main.go

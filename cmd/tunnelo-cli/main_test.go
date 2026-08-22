@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"go.arwos.org/tunnelo/internal/util"
+	"github.com/arwos/tunnelo/internal/util"
 )
 
 func TestParsePortConfig(t *testing.T) {
